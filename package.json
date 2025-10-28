@@ -1,0 +1,51 @@
+{
+  "name": "taskpilot",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "prisma:migrate": "prisma migrate dev",
+    "prisma:seed": "prisma db seed",
+    "test": "playwright test",
+    "test:unit": "vitest run"
+  },
+  "dependencies": {
+    "@prisma/client": "latest",
+    "@radix-ui/react-slot": "latest",
+    "@vercel/cron": "latest",
+    "ai": "latest",
+    "chrono-node": "latest",
+    "class-variance-authority": "latest",
+    "clsx": "latest",
+    "date-fns": "latest",
+    "googleapis": "latest",
+    "lucide-react": "latest",
+    "next": "14.2.5",
+    "next-auth": "latest",
+    "openai": "latest",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "tailwind-merge": "latest",
+    "zod": "latest",
+    "luxon": "latest",
+    "next-themes": "latest",
+    "lru-cache": "latest"
+  },
+  "devDependencies": {
+    "@playwright/test": "latest",
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "autoprefixer": "latest",
+    "eslint": "latest",
+    "eslint-config-next": "latest",
+    "postcss": "latest",
+    "prisma": "latest",
+    "prettier": "latest",
+    "tailwindcss": "latest",
+    "typescript": "latest",
+    "vitest": "latest"
+  }
+}
